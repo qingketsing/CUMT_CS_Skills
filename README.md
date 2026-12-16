@@ -1,6 +1,8 @@
 # CUMT_CS_Skills
 
-面向 AI Agent（如 DeepSeek Harness / DSH）的可复用技能（Skills）集合仓库，用于沉淀《网络攻防实践》等课程与实验的自动化操作经验。
+## 收下这最后的波纹吧.....
+
+面向 AI Agent（如 DeepSeek Harness / DSH）的可复用技能（Skills）集合仓库，用于沉淀课程与实验的自动化操作经验。
 
 每个技能以**独立文件夹**的形式放在仓库根目录下，文件夹内含 `SKILL.md` 及可选的 `references/`、`scripts/` 等资源。
 
