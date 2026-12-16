@@ -1,0 +1,4 @@
+interface:
+  display_name: "Linux Lab Autosubmit"
+  short_description: "Claim, finish, and submit Linux lab code and report tasks"
+  default_prompt: "Use $linux-lab-autosubmit. Tell me what account and report information you need, then discover the tutorial file and vscode environment from the current workspace and submit my Linux lab tasks."
