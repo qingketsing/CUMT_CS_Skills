@@ -88,6 +88,12 @@ CUMT_CS_Skills/
 
 > `linux-lab-autosubmit` 在 Claude Code 下可使用 `.claude/skills/linux-lab-autosubmit.md`；在 Codex 下使用根目录 `SKILL.md` 与 `agents/openai.yaml`。
 
+## 致谢
+
+感谢为本仓库贡献技能的同学们：
+
+- [@qianmo-su](https://github.com/qianmo-su)：贡献了 `linux-lab-autosubmit` 技能（Linux 内核实验自动领题、做题、生成报告与提交）。
+
 ## 许可
 
 本项目采用 **MIT License** 开源，详见 [LICENSE](./LICENSE)。
